@@ -23,6 +23,7 @@
 [Deployment]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/7.-Deployment
 [Technical Implementation]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/8.-Technical-Implementation
 [Analytical Findings]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/9.-Analytical-Findings
+[Recommendations]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/10.-Recommendations
 [Future Work]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/11.-Future-Work
 [Lessons Learned]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/12.-Lessons-Learned
 [References]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/13.-References
