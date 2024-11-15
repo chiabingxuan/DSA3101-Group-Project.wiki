@@ -20,12 +20,12 @@
 [Subgroup A: User Behavior and Satisfaction]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/05.-Subgroup-A:-User-Behavior-and-Satisfaction
 [Subgroup B: System Optimization and Forecasting]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/06.-Subgroup-B:-System-Optimization-and-Forecasting
 [Deployment]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/07.-Deployment
-[Technical Implementation]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/07.-Technical-Implementation
-[Recommendations]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/08.-Recommendations
-[Future Work]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/09.-Future-Work
-[Lessons Learned]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/10.-Lessons-Learned
-[References]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/11.-References
-[Appendices]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/12.-Appendices
+[Technical Implementation]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/08.-Technical-Implementation
+[Recommendations]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/09.-Recommendations
+[Future Work]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/10.-Future-Work
+[Lessons Learned]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/11.-Lessons-Learned
+[References]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/12.-References
+[Appendices]: https://github.com/chiabingxuan/DSA3101-Group-Project/wiki/13.-Appendices
 
 
 
